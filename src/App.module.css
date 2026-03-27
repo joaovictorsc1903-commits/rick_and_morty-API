@@ -1,0 +1,13 @@
+.logo{
+    width: 40%;
+    animation: fromTop 500ms ease-in-out;
+}
+
+@keyframes fromTop {
+    0%{
+        transform: translateY(-500px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
